@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "বাংলা ক্যালোরি",
+    "slug": "wb-calorie-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "wb-calorie",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4A825"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.wbcalorie.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take photos of your Bengali meals to analyze calories",
+        "NSPhotoLibraryUsageDescription": "Choose photos of your Bengali meals from gallery"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F4A825"
+      },
+      "package": "com.wbcalorie.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow বাংলা ক্যালোরি to access your camera to photograph your meals."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow বাংলা ক্যালোরি to access your photos to analyze meals."
+        }
+      ]
+    ]
+  }
+}
